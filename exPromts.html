@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <!-- Receba 4 notas usando o Prompts e retorne um alerta 
+  
+    informando se o aluno passou ou foi reprovado!
+
+    O sistema precisa aceitar números reais (5.5, 1.8, etc)
+    nota média para passar é >= 7 -->
+
+    <script>
+
+        let nota1 = Number(window.prompt("Digite a sua nota 1"))
+        let nota2 = Number(window.prompt("Digite a sua nota 2"))
+        let nota3 = Number(window.prompt("Digite a sua nota 3"))
+        let nota4 = Number(window.prompt("Digite a sua nota 4"))
+
+        let media = (nota1 + nota2 + nota3 + nota4)/4
+
+        if (media >= 7) {
+            window.alert(`Sua nota é ${media}, você foi APROVADO`)
+        } else {
+            window.alert(`Sua nota foi ${media}, foi foi REPROVADO`)
+        }
+        
+        
+        
+
+    </script>
+
+</body>
+</html>

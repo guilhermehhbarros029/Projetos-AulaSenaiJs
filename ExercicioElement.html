@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>getElementById</title>
+</head>
+
+
+<body id="background">
+    
+<!-- Criar 3 botões no HTML com os nomes: Azul, Vermelho e Verde -->
+<!-- Ao clicar nos botões, a pagina inteira ficara com a cor respectiva ao clique. -->.
+<!-- Ex: Cliquei no botão azul, o background da pagina ficara azul-->
+
+
+    <button id="botão1">Botão Azul</button>
+    <button id="botão2">Botão Vermelho</button>
+    <button id="botão3">Botão Verde</button>
+
+<script>
+
+    let botãoAzul = document.getElementById('botão1')
+
+        botãoAzul.addEventListener('click', function(){
+            background.style.backgroundColor = 'Blue'
+        })
+
+
+
+
+    let botãoVermelho = document.getElementById('botão2')
+
+        botãoVermelho.addEventListener('click', function(){
+            background.style.backgroundColor = 'red'
+        })
+
+
+
+
+    let botãoVerde = document.getElementById('botão3')
+
+        botãoVerde.addEventListener('click', function(){
+            background.style.backgroundColor = 'green'
+        })
+
+
+
+</script>
+
+
+</body>
+</html>

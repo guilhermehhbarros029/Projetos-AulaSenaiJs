@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        /* body{
+            width: 100vh;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-sizing: border-box;
+        } */
+
+        #quadrado{
+            width: 100px;
+            height: 100px;
+            background-color: bisque;
+            text-align: center;
+            line-height: 100px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div id="quadrado"> <p>Aqui</p> </div>
+
+    <script>
+
+
+        let elementoQuadrado = document.getElementById(`quadrado`)
+
+        elementoQuadrado.addEventListener(`mouseenter`, function() {
+            elementoQuadrado.style.backgroundColor = `red`
+        })
+
+        elementoQuadrado.addEventListener(`mouseout`, function() {
+            elementoQuadrado.style.backgroundColor = `green`
+        })
+
+    </script>
+
+</body>
+</html>
